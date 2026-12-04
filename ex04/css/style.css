@@ -23,7 +23,7 @@ body {
     box-shadow: 0 4px 18px rgba(21, 101, 192, 0.12);
 }
 
-/* Tiêu đề 2 dòng */
+
 h1 {
     margin: 0 0 8px;
     color: #1565C0;
@@ -40,7 +40,7 @@ h1 span {
     font-size: 0.7em;
 }
 
-/* Ảnh banner ngang */
+
 .anhbanner {
     display: block;
     width: 100%;
@@ -50,7 +50,7 @@ h1 span {
     object-fit: cover;
 }
 
-/* Đoạn văn và chữ cái đầu */
+
 p {
     margin: 0 0 16px;
     text-align: justify;
@@ -65,7 +65,7 @@ p::first-letter {
     padding: 0.1rem 0.35rem 0 0;
 }
 
-/* Thanh tiêu đề phụ căn phải */
+
 .tieude-phu {
     margin: 20px 0 16px;
     padding: 12px 18px;
