@@ -1,0 +1,86 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 16px 20px;
+    background: #fff;
+    color: #000;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.trang {
+    max-width: 820px;
+    margin: 0 auto;
+}
+
+h1 {
+    margin: 0 0 22px;
+    color: #C2185B;
+    font-size: 26px;
+    text-align: center;
+}
+
+/* Bố cục 2 cột */
+.bocuc-2-cot {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.cot-trai img {
+    display: block;
+    width: 160px;
+    max-width: 100%;
+}
+
+.nhanmuc {
+    display: inline-block;
+    margin: 0 0 10px;
+    padding: 4px 10px;
+    background: #FFC0CB;
+    color: #000;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 0;
+}
+
+ul {
+    margin: 0;
+    padding-left: 24px;
+    line-height: 1.9;
+}
+
+.dsvuong {
+    list-style-type: square;
+}
+
+.dstron {
+    list-style-type: circle;
+}
+
+.khoi + .khoi {
+    margin-top: 18px;
+}
+
+.banquyen {
+    margin: 26px 0 0;
+    color: #0000EE;
+    text-align: center;
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .bocuc-2-cot {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
