@@ -31,7 +31,7 @@ h1 {
     font-weight: 700;
 }
 
-/* Sidebar + nội dung chính */
+
 .bocuc {
     display: grid;
     grid-template-columns: 210px 1fr;
