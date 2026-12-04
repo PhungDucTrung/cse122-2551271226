@@ -1,0 +1,159 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 20px 12px;
+    background: #FFFFFF;
+    color: #333;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.trang {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 14px 16px 20px;
+    background: #FFFFFF;
+    border: 1px solid #C9D8E8;
+}
+
+h1 {
+    margin: 0 0 14px;
+    color: #1668C1;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+/* Sidebar + nội dung chính */
+.bocuc {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.menu a {
+    display: block;
+    margin-bottom: 3px;
+    padding: 8px 10px;
+    background: #EAF4FD;
+    color: #1668C1;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    background: #D9EBFC;
+}
+
+.chuyen-muc {
+    margin-bottom: 16px;
+    scroll-margin-top: 12px;
+}
+
+.chuyen-muc:last-child {
+    margin-bottom: 0;
+}
+
+.tieu-de-muc {
+    margin: 0;
+    padding: 5px 10px;
+    background: #1668C1;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.bai-viet {
+    display: grid;
+    grid-template-columns: 1fr 140px;
+    gap: 14px;
+    align-items: start;
+    padding: 8px 0;
+}
+
+.bai-viet + .bai-viet {
+    border-top: 1px solid #E3E7EC;
+}
+
+.mo-ta h3 {
+    margin: 0 0 4px;
+    color: #1668C1;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.mo-ta p {
+    margin: 0;
+    color: #333;
+    font-size: 13px;
+    line-height: 1.55;
+}
+
+.bai-viet img {
+    display: block;
+    width: 140px;
+    height: 93px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.ve-dau-trang {
+    display: block;
+    margin-top: 4px;
+    color: #1668C1;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: right;
+    text-decoration: none;
+}
+
+.ve-dau-trang:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 12px;
+    }
+
+    .trang {
+        padding: 12px;
+    }
+
+    .bocuc {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .menu {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px;
+    }
+
+    .menu a {
+        flex: 1 1 45%;
+        margin-bottom: 0;
+    }
+
+    .bai-viet {
+        grid-template-columns: 1fr 120px;
+        gap: 10px;
+    }
+
+    .bai-viet img {
+        width: 120px;
+        height: 80px;
+    }
+}
