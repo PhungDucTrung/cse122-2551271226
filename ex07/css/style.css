@@ -1,0 +1,141 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 16px 12px;
+    background: #f2f2f2;
+    color: #333;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.khung-km {
+    width: 860px;
+    max-width: 100%;
+    margin: 0 auto;
+    background: #FFFFFF;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.khung-km header {
+    padding: 14px;
+    background: #C8102E;
+    text-align: center;
+}
+
+.khung-km h1 {
+    margin: 0;
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.daiphu {
+    padding: 7px;
+    background: #FBE3E8;
+    color: #C8102E;
+    font-weight: 700;
+    text-align: center;
+}
+
+/* Bố cục 2 cột và vạch phân cách dọc */
+.than {
+    display: grid;
+    grid-template-columns: 1fr 1px 1fr;
+    gap: 0 20px;
+    padding: 24px 24px 32px;
+}
+
+.cot-san-pham {
+    grid-column: 3;
+    grid-row: 1;
+    display: flow-root;
+}
+
+.vach {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: center;
+    align-self: start;
+    width: 1px;
+    height: 250px;
+    background: #d9d9d9;
+}
+
+.cot-cach {
+    grid-column: 1;
+    grid-row: 1;
+    padding-top: 220px;
+}
+
+.anh-san-pham {
+    float: right;
+    width: 180px;
+    height: auto;
+    margin: 0 0 10px 16px;
+}
+
+.nhan-muc {
+    margin: 0 0 6px;
+    color: #C8102E;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.nhan-muc::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    margin-right: 6px;
+    border: 1px solid #C8102E;
+    vertical-align: -1px;
+}
+
+.muc + .muc {
+    margin-top: 14px;
+}
+
+ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 4px;
+    line-height: 1.6;
+}
+
+li::marker {
+    color: #333;
+}
+
+@media (max-width: 700px) {
+    body {
+        padding: 12px;
+    }
+
+    .than {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        padding: 20px 18px 26px;
+    }
+
+    .vach {
+        display: none;
+    }
+
+    .cot-san-pham,
+    .cot-cach {
+        grid-column: 1;
+        grid-row: auto;
+        padding-top: 0;
+    }
+
+    .anh-san-pham {
+        width: 150px;
+    }
+}
