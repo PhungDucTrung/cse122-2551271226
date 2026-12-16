@@ -1,0 +1,130 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff url("../images/Nen.gif") repeat;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.khung-bai {
+  flex-shrink: 0;
+  width: 420px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.94);
+  border-radius: 10px;
+  box-shadow: 0 8px 26px rgba(30, 45, 65, 0.16);
+}
+
+.tolich {
+  padding: 15px 16px 11px;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  background: #ffffff;
+  text-align: center;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.nam {
+  margin: 0;
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 1;
+  color: #c62828;
+}
+
+.thang {
+  margin: 0 0 7px;
+  font-size: 18px;
+  line-height: 1;
+  color: #1565c0;
+}
+
+.ngay {
+  margin: 0 0 -7px;
+  font-family: Cambria, "Times New Roman", Times, serif;
+  font-size: 52px;
+  font-weight: bold;
+  line-height: 1;
+  color: #c62828;
+}
+
+.thu {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1;
+  color: #1565c0;
+}
+
+.chao {
+  margin: 16px 0;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 17px;
+  font-style: italic;
+  line-height: 17px;
+  text-align: center;
+  color: #c62828;
+}
+
+#formlich {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  padding: 14px;
+  border: 2px solid #1565c0;
+  border-radius: 8px;
+  background: transparent;
+}
+
+.nhom {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.nhom label {
+  font-size: 13px;
+  line-height: normal;
+  color: #000000;
+}
+
+.nhom input {
+  width: 63px;
+  height: 24px;
+  padding: 0;
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  background: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  text-align: center;
+  color: #000000;
+}
+
+#formlich button {
+  flex: 0 0 54px;
+  width: 54px;
+  height: 41px;
+  padding: 4px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 8px;
+  background: #536e7c;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  line-height: 1.2;
+  text-align: center;
+  cursor: pointer;
+}
