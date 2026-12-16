@@ -1,0 +1,47 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f1f2f5;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.khung-bai {
+  width: 440px;
+  margin: 0 auto;
+  padding-bottom: 24px;
+}
+
+.dong-ho {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  height: 143px;
+  padding: 20px 0 0 28px;
+  background: #000000;
+  border-radius: 9px;
+}
+
+.dong-ho img {
+  display: block;
+  width: 32px;
+  height: 32px;
+}
+
+.dong-ho .hai-cham {
+  width: 24px;
+}
+
+.chao {
+  width: 384px;
+  margin: 40px auto 0;
+  padding: 13px 20px;
+  background: #ffffff;
+  border-radius: 11px;
+  text-align: center;
+  font-size: 48px;
+  line-height: normal;
+  color: #c7232a;
+}
