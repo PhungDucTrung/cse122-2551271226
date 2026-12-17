@@ -1,0 +1,120 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.ung-dung {
+  width: 600px;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
+}
+
+header {
+  padding: 18px 24px;
+  background: #6d28d9;
+  color: #ffffff;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 20px;
+}
+
+header p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.thanh-nhap {
+  display: flex;
+  gap: 10px;
+  padding: 18px 24px;
+  border-bottom: 1px solid #ede9fe;
+}
+
+.thanh-nhap input {
+  flex: 1;
+  height: 40px;
+  padding: 0 14px;
+  border: 1px solid #e7e4f2;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.thanh-nhap button {
+  padding: 0 20px;
+  border: none;
+  border-radius: 6px;
+  background: #6d28d9;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+ul {
+  margin: 0;
+  padding: 8px 24px 14px;
+  list-style: none;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 0;
+  border-bottom: 1px dashed #ede9fe;
+  cursor: pointer;
+}
+
+.o-kiem {
+  width: 22px;
+  height: 22px;
+  border: 2px solid #a78bfa;
+  border-radius: 5px;
+}
+
+.ten-viec {
+  flex: 1;
+  font-size: 14px;
+}
+
+li.done .o-kiem {
+  background: #6d28d9;
+  border-color: #6d28d9;
+}
+
+li.done .ten-viec {
+  color: #9ca3af;
+  text-decoration: line-through;
+}
+
+.nut-xoa {
+  padding: 5px 12px;
+  border: none;
+  border-radius: 6px;
+  background: #fde2e2;
+  color: #b91c1c;
+  font-family: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.chan-trang {
+  padding: 18px 24px;
+  font-size: 13px;
+  color: #6b7280;
+}
