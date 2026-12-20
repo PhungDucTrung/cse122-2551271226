@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phòng thí nghiệm hiệu ứng ảnh - CSS3 & SVG Filter</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="container">
+    <!-- Khung trưng bày ảnh -->
+    <div class="khung-anh">
+      <img id="targetImg" class="fx-gray" src="images/hoahong.gif" alt="Hoa hồng">
+      <p class="chu-nghe-thuat">Special For You</p>
+    </div>
+
+    <!-- Thanh điều khiển 13 nút hiệu ứng -->
+    <div class="thanh-nut" id="btnGroup">
+      <button type="button" class="active" data-fx="fx-gray">Gray</button>
+      <button type="button" data-fx="fx-xray">Xray</button>
+      <button type="button" data-fx="fx-invert">Invert</button>
+      <button type="button" data-fx="fx-fliph">FlipH</button>
+      <button type="button" data-fx="fx-flipv">FlipV</button>
+      <button type="button" data-fx="fx-glow">Glow</button>
+      <button type="button" data-fx="fx-shadow">Shadow</button>
+      <button type="button" data-fx="fx-bold-shadow">Bold Shadow</button>
+      <button type="button" data-fx="fx-dropshadow">DropShadow</button>
+      <button type="button" data-fx="fx-blur">Blur</button>
+      <button type="button" data-fx="fx-wave">Wave</button>
+      <button type="button" data-fx="fx-mask">Mask</button>
+      <button type="button" data-fx="fx-alpha">Alpha</button>
+    </div>
+  </main>
+
+  <!-- Bộ lọc SVG tạo hiệu ứng gợn sóng (Wave) -->
+  <svg width="0" height="0" style="position:absolute;">
+    <defs>
+      <filter id="song">
+        <feTurbulence type="turbulence" baseFrequency="0.02 0.05" numOctaves="2" result="noise" />
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="12" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </defs>
+  </svg>
+
+  <script>
+    const img = document.getElementById('targetImg');
+    const buttons = document.querySelectorAll('#btnGroup button');
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        // Cập nhật nút đang chọn
+        buttons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        // Áp dụng class hiệu ứng tương ứng cho ảnh
+        img.className = btn.dataset.fx;
+      });
+    });
+  </script>
+</body>
+</html>
