@@ -1,0 +1,64 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background-color: #ffffff;
+  color: #1f2937;
+  line-height: 1.7;
+  padding: 36px 24px;
+}
+
+/* Bố cục 2 cột: ảnh trái 300px, chữ phải 1fr */
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+/* Ảnh cột trái bo góc 8px và có bóng đổ */
+.hinh-anh img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Tiêu đề vàng đồng có bóng đổ kép */
+.noi-dung h1 {
+  color: #C9A227;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  text-shadow: 1px 1px 0 rgba(255, 255, 255, 0.9), 2px 3px 6px rgba(0, 0, 0, 0.25);
+}
+
+/* Khung nội dung viền nét đứt màu cam */
+.khung-chu {
+  border: 2px dashed #E07B00;
+  border-radius: 8px;
+  padding: 20px 24px;
+  background-color: #ffffff;
+}
+
+.khung-chu p {
+  margin-bottom: 16px;
+  font-size: 16px;
+}
+
+.khung-chu p:last-child {
+  margin-bottom: 0;
+}
+
+/* Tô nổi bật từ khóa địa danh */
+.noi-bat {
+  color: #c62828;
+  font-weight: 700;
+}
