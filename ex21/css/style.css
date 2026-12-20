@@ -1,0 +1,170 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #1f2937;
+  line-height: 1.5;
+}
+
+/* Khung chính 4 vùng bằng CSS Grid Areas */
+.portal {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 200px 1fr 180px;
+  grid-template-rows: auto 1fr;
+  grid-template-areas:
+    "banner banner banner"
+    "menu main qc";
+}
+
+/* Vùng 1: Banner */
+.banner {
+  grid-area: banner;
+  background-color: #C62828;
+  background-image: url("../images/Nen_banner.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  padding: 18px 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.banner .logo {
+  height: 48px;
+  width: auto;
+  display: block;
+}
+
+.banner h1 {
+  font-size: 26px;
+  font-weight: 700;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+/* Vùng 2: Menu dọc bên trái */
+.menu {
+  grid-area: menu;
+  background: linear-gradient(180deg, #C62828 0%, #8E0000 100%);
+  padding: 16px 0;
+}
+
+.menu ul {
+  list-style: none;
+}
+
+.menu li {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.menu a {
+  display: block;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 12px 18px;
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+}
+
+.menu a:hover {
+  background-color: rgba(255, 255, 255, 0.14);
+}
+
+/* Vùng 3: Nội dung chính */
+.main {
+  grid-area: main;
+  padding: 24px 28px;
+  background-color: #ffffff;
+}
+
+.main h2 {
+  color: #C62828;
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+.thanh-bai-tap {
+  background-color: #FFE082;
+  border-radius: 6px;
+  padding: 12px 20px;
+  margin-bottom: 20px;
+}
+
+.thanh-bai-tap ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding-left: 18px;
+  font-size: 14px;
+  color: #111827;
+}
+
+.khung-noi-dung {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 20px 24px;
+  background-color: #ffffff;
+}
+
+.khung-noi-dung .mo-ta {
+  margin-bottom: 16px;
+  font-size: 15px;
+}
+
+.ket-qua-mau {
+  text-align: center;
+  padding: 12px 0;
+  font-size: 15px;
+}
+
+/* Vùng 4: Quảng cáo bên phải */
+.qc {
+  grid-area: qc;
+  padding: 20px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  background-color: #ffffff;
+}
+
+.qc img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+}
+
+/* Responsive: gộp về 1 cột trên thiết bị di động */
+@media (max-width: 768px) {
+  .portal {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto auto;
+    grid-template-areas:
+      "banner"
+      "menu"
+      "main"
+      "qc";
+  }
+
+  .banner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .qc {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .qc img {
+    max-width: 240px;
+  }
+}
