@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng ký tài khoản</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <form class="thedk" id="registerForm" novalidate>
+    <h1>Đăng ký tài khoản</h1>
+    <p class="mota">Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
+
+    <div class="nhom">
+      <label for="fullname">Họ và tên</label>
+      <input type="text" id="fullname" name="fullname" placeholder="Nhập họ và tên">
+      <div class="tb" id="fullnameTb"></div>
+    </div>
+
+    <div class="nhom">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="Ví dụ: an.nv@tlu.edu.vn">
+      <div class="tb" id="emailTb"></div>
+    </div>
+
+    <div class="nhom">
+      <label for="password">Mật khẩu</label>
+      <input type="password" id="password" name="password" placeholder="Ít nhất 6 ký tự">
+      <div class="tb" id="passwordTb"></div>
+    </div>
+
+    <div class="nhom">
+      <label for="confirmPassword">Xác nhận mật khẩu</label>
+      <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Nhập lại mật khẩu">
+      <div class="tb" id="confirmPasswordTb"></div>
+    </div>
+
+    <button type="submit">Đăng ký</button>
+    <div class="tb-chung" id="formStatus"></div>
+  </form>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
