@@ -1,0 +1,8 @@
+.sidebar {
+  width: 230px;
+  flex-shrink: 0;
+}
+
+.progress {
+  --bs-progress-height: 6px;
+}
